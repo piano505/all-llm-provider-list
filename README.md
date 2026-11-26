@@ -1,8 +1,8 @@
 # All LLM providers
 
-**501 providers** · 4,665 model IDs · API URLs, env vars, and model names in one place.
+**502 providers** · 4,668 model IDs · API URLs, env vars, and model names in one place.
 
-Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-11-25.
+Always confirm endpoints against official docs. To add or correct a provider, see [docs/contributing.md](docs/contributing.md). Updated 2026-11-26.
 
 ## Quick start
 
@@ -86,7 +86,7 @@ print(client.chat.completions.create(
 | [Inference platforms](#inference-platforms) | 65 |
 | [Cloud and enterprise](#cloud-and-enterprise) | 43 |
 | [Gateways and routers](#gateways-and-routers) | 137 |
-| [Aggregators](#aggregators) | 22 |
+| [Aggregators](#aggregators) | 23 |
 | [OAuth and IDE](#oauth-and-ide) | 22 |
 | [Public endpoints](#public-endpoints) | 10 |
 | [Search APIs](#search-apis) | 19 |
@@ -97,7 +97,7 @@ print(client.chat.completions.create(
 | [Specialized](#specialized) | 6 |
 | [Local and self-hosted](#local-and-self-hosted) | 27 |
 | Web cookie adapters (in data only) | 34 |
-| **Total** | **501** |
+| **Total** | **502** |
 
 Unofficial **web-cookie / browser-session** adapters (34) stay in `data/providers.json` so they do not clutter this page. List them with `python llm_lookup.py --category "Web Cookie"`.
 
@@ -475,6 +475,7 @@ Multi-vendor catalogs under one bill.
 | [Computorail](https://computorail.com) | `https://api.computorail.net/v1` | gpt-5.5, claude-sonnet-4-6 | `COMPUTORAIL_API_KEY` |
 | [Suanliqiao](https://suanliqiao.cn) | `https://suanliqiao.cn/v1` | kimi-k3, glm-5.3 | `SUANLIQIAO_API_KEY` |
 | [QCode.cc](https://qcode.cc) | `https://api.qcode.cc/openai/v1` | gpt-6.2-sol, glm-5.3, kimi-k3 | `QCODE_API_KEY` |
+| [NiceAI](https://niceai.dev/en) | `https://api.niceai.dev/v1` | gpt-6.2-sol, gpt-6.2-astra, gpt-6.1-sol | `NICEAI_API_KEY` |
 
 ## OAuth and IDE
 

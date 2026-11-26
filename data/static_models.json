@@ -5315,6 +5315,11 @@
       "plugsky-embed",
       "plugsky-embed-nim",
       "plugsky-embed-multilingual"
+    ],
+    "niceai": [
+      "gpt-6.2-sol",
+      "gpt-6.2-astra",
+      "gpt-6.1-sol"
     ]
   }
 }

@@ -8831,5 +8831,24 @@
     "env_variable": "PLUGSKY_API_KEY",
     "openai_compatible": true,
     "notes": "OpenAI-compatible multi-model API with 39 public model IDs. Flat monthly plans; Builder and Scale have no monthly token cap, no per-token overage and no pay-as-you-go meter. Free plan is an evaluation tier: 100 requests/day, 50K tokens/day, no card. Docs: https://plugsky.com/docs Pricing: https://plugsky.com/pricing"
+  },
+  {
+    "id": 502,
+    "name": "NiceAI",
+    "slug": "niceai",
+    "aliases": [
+      "niceai.dev"
+    ],
+    "category": "Aggregator",
+    "website": "https://niceai.dev/en",
+    "api_base_url": "https://api.niceai.dev/v1",
+    "popular_models": [
+      "gpt-6.2-sol",
+      "gpt-6.2-astra",
+      "gpt-6.1-sol"
+    ],
+    "env_variable": "NICEAI_API_KEY",
+    "openai_compatible": true,
+    "notes": "Third-party API relay built on sub2api. OpenAI-compatible endpoint at https://api.niceai.dev/v1; Anthropic Messages clients use https://api.niceai.dev (no /v1); Gemini clients use /v1beta. Pay-as-you-go. Docs: https://wiki.niceai.dev/en/"
   }
 ]

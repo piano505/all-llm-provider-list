@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-23T17:34:36.239068+00:00",
-  "total_providers": 493,
-  "total_models": 5619,
+  "updated_at": "2026-11-26T08:49:39.805216+00:00",
+  "total_providers": 494,
+  "total_models": 5622,
   "providers": {
     "openai": {
       "provider_id": 1,
@@ -11372,6 +11372,21 @@
         "gpt-6.2-sol",
         "glm-5.3",
         "kimi-k3"
+      ]
+    },
+    "niceai": {
+      "provider_id": 502,
+      "provider_name": "NiceAI",
+      "category": "Aggregator",
+      "api_base_url": "https://api.niceai.dev/v1",
+      "models_endpoint": "https://api.niceai.dev/v1/models",
+      "count": 3,
+      "source": "static",
+      "updated_at": "2026-11-26T08:49:39.805216+00:00",
+      "models": [
+        "gpt-6.2-sol",
+        "gpt-6.2-astra",
+        "gpt-6.1-sol"
       ]
     }
   }
